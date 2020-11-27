@@ -1,5 +1,8 @@
 # BMI assignement
 
+[This report is available here](https://github.com/UTBM-AGH-courses/agh-android-samples/wiki/BMI-report)
+
+
 <p float="center">
   <img src="images/Screenshot_1606466813.png" width="300" />
   <img src="images/Screenshot_1606466819.png" width="300" /> 
