@@ -7,7 +7,7 @@
 
 ## The conception
 
-This game is based on a simple activity "HowManyFingersActivity" with some basics widgets : 
+This game is based on a simple activity "BMIActivity" with some basics widgets : 
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
